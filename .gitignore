@@ -1,0 +1,8 @@
+node_modules/
+# your own data never lives in the repo (it's in ~/.local/share/stock-on-hand or $STOCK_ON_HAND_DIR)
+*.local.json
+.env
+# old versions kept locally
+legacy-gtk/
+app/legacy/
+__pycache__/

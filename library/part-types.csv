@@ -1,0 +1,89 @@
+type,label,matches,price
+mcu,Microcontroller board,esp32|esp8266|arduino|uno|nano|pro mini|pro micro|pico|rp2040|stm32|attiny|microcontroller|wemos|nodemcu|xiao|teensy,4
+wifi-mcu,Wi-Fi board (ESP32/ESP8266/Pico W),esp32|esp8266|nodemcu|wemos|pico w,4
+esp32,ESP32 board,esp32,5
+arduino,Arduino board,arduino|uno|nano|pro mini|pro micro|mega,6
+pico,Raspberry Pi Pico,pico|rp2040,5
+display,Small display (OLED/TFT/LCD),display|oled|tft|lcd|ssd1306|st7789|ili9341|screen,3
+eink,E-ink display,e-ink|eink|epaper|e-paper,12
+matrix,LED matrix (MAX7219),led matrix|max7219|dot matrix,4
+li-ion,18650 / Li-ion cell,18650|li-ion|lithium-ion|lithium|lipo|li-po|liion,4
+charger,Li-ion charger board (TP4056),tp4056|li-ion charger|charger module|charging module|ip5306,1
+usb-c,USB-C breakout / port,usb-c|usb c|type-c|jrc-b008,1
+boost,Boost converter (MT3608 etc.),boost|mt3608|step-up|step up,1
+buck,Buck converter (LM2596/MP1584),buck|lm2596|mp1584|step-down|step down,1
+solar,Small solar panel,solar panel|solar cell|solar,5
+touch,Touch sensor (TTP223),tp223|ttp223|touch sensor|capacitive touch|touch button,1
+button,Push button,button|tactile|push button,1
+switch,On/off switch,switch|toggle switch|rocker|slide switch,1
+vibe,Vibration motor,vibration|coin motor|pancake|haptic,1
+perfboard,Perfboard / protoboard,perfboard|protoboard|stripboard|veroboard,2
+wire,Hookup wire,hookup|jumper|dupont|stranded|silicone wire,5
+solder,Solder,solder,6
+hv,High-voltage module (801-2 etc.),high voltage|801-2|hv module|arc generator,3
+led,LEDs,led|leds,1
+ws2812,Addressable LEDs (WS2812/NeoPixel),ws2812|ws2812b|neopixel|addressable|sk6812|led strip,5
+resistor,Resistors,resistor,2
+capacitor,Capacitors,capacitor,2
+transistor,Transistor or MOSFET,transistor|mosfet|2n2222|bc547|irlz44n|ao3400|2n7000,1
+mosfet,MOSFET,mosfet|irlz44n|ao3400|irf520|2n7000,1.5
+relay,Relay module,relay|ssr,1.5
+servo,Servo,servo|sg90|mg90|mg996,2
+dc-motor,DC / gear motor,dc motor|gear motor|tt motor|n20,1.5
+stepper,Stepper motor,stepper|28byj|nema,4
+motor-driver,Motor driver,l298n|l9110|drv8833|tb6612|motor driver|a4988|tmc2209|uln2003,2
+buzzer,Buzzer,buzzer|piezo,1
+speaker,Speaker,speaker,1.5
+amp,Audio amplifier,amplifier|pam8403|max98357|i2s amp,2
+temp,Temperature/humidity sensor,dht11|dht22|ds18b20|bme280|bmp280|bme680|aht20|aht10|sht31|sht30|temperature sensor|humidity sensor,3
+co2,CO2 / air quality sensor,scd40|scd41|scd30|mh-z19|ccs811|sgp30|ens160|co2|pms5003|air quality,25
+gas,Gas sensor (MQ series),mq-2|mq-135|mq-7|mq-3|gas sensor,2
+pir,Motion sensor (PIR),pir|hc-sr501|am312|motion sensor,1.5
+ultrasonic,Distance sensor,hc-sr04|ultrasonic|vl53l0x|vl53l1x|tof|distance sensor,1.5
+light,Light sensor,ldr|photoresistor|bh1750|light sensor|tsl2561,1
+imu,Accelerometer / IMU,mpu6050|mpu9250|imu|accelerometer|gyro|adxl345|bno055|lsm6ds,2.5
+rtc,Real-time clock,rtc|ds3231|ds1307,1.5
+reed,Reed switch,reed,1
+hall,Hall sensor,hall sensor|hall effect|a3144|ss49e,1
+soil,Soil moisture sensor,soil,2
+current,Current/voltage sensor,ina219|ina226|ina3221|acs712|current sensor,2
+ct,Current clamp (SCT-013),sct-013|ct clamp|current transformer|current clamp,5
+mic,Microphone,microphone|mic|max4466|max9814|inmp441,2
+sd,SD card module,sd card|microsd|sd module,1
+gps,GPS module,gps|neo-6m|neo-m8n,8
+rfid,RFID / NFC reader,rfid|rc522|pn532|nfc,3
+ir,IR receiver / IR LED,ir receiver|ir led|infrared|vs1838|tsop,1
+lora,LoRa module,lora|sx1276|sx1262|rfm95,7
+camera,ESP32-CAM / camera,esp32-cam|esp32 cam|camera|ov2640,8
+enclosure,Enclosure / project box,enclosure|project box|case,3
+encoder,Rotary encoder,encoder|ky-040,1
+pot,Potentiometer,potentiometer|pot,1
+fan,Fan,fan,3
+pump,Small water pump,pump,3
+joystick,Joystick,joystick,1
+loadcell,Load cell + HX711,load cell|hx711,4
+thermocouple,Thermocouple + amp (MAX6675),thermocouple|max6675|max31855,4
+rain,Rain sensor,rain sensor|raindrop|rain gauge,1
+pulse,Pulse sensor (MAX30102),max30102|pulse sensor|heart rate,3
+obd,OBD2 adapter (ELM327),elm327|obd,10
+sbc,Single-board computer (Raspberry Pi etc.),raspberry pi 3|raspberry pi 4|raspberry pi 5|raspberry pi zero|pi zero|pi 3|pi 4|pi 5|rpi|orange pi|rock pi|radxa|single board computer|sbc,70
+screws,Screws / bolts assortment,screw|screws|bolt|bolts|m3 screw|m4 screw|wood screw,5
+magnets,Neodymium magnets,magnet|magnets|neodymium,4
+wood,Wood / plywood board,plywood|mdf|wood board|wooden board|pine board|timber,8
+filament,3D printer filament,filament|pla|petg|abs filament|tpu,18
+heat-insert,Heat-set inserts,heat-set insert|heat set insert|threaded insert,5
+pegboard,Pegboard + hooks,pegboard|peg board,15
+alu-profile,Aluminium profile,aluminium profile|aluminum profile|alu profile|2020 profile|led channel,8
+led-strip,12 V LED strip,led strip|led tape|cob strip|cob led strip,6
+psu-12v,12 V power supply,12v power supply|12v adapter|12v psu|power supply 12v|12 v power supply,8
+zip-ties,Cable ties,zip tie|zip ties|cable tie|cable ties,3
+glue,Glue (hot glue / epoxy),hot glue|epoxy|super glue|wood glue|glue,4
+carbon-filter,Activated carbon filter,carbon filter|activated carbon,6
+keyswitch,Mechanical key switches,key switch|keyswitch|cherry mx|gateron|kailh,4
+keycap,Keycaps,keycap|keycaps,3
+banana-jack,Banana jacks / binding posts,banana jack|banana socket|binding post,2
+atx-psu,ATX computer power supply,atx|atx psu|computer power supply|pc power supply,25
+velcro,Velcro straps,velcro|hook and loop,4
+coolant-hose,Flexible arm (coolant hose),coolant hose|loc-line|loc line|flexible arm,8
+alligator-clip,Alligator clips,alligator clip|crocodile clip|alligator clips,2
+bearing,608 bearings,608|bearing|bearings|skateboard bearing,2

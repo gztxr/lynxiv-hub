@@ -1,0 +1,27 @@
+{
+  "name": "lynxiv-hub",
+  "version": "3.0.0",
+  "description": "A self-hosted workbench for makers: your parts, what you can build with them, your builds and what to buy. Phone + desktop, works offline, no cloud.",
+  "main": "main.js",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "electron .",
+    "server": "node server.js",
+    "demo": "node scripts/demo.js",
+    "link": "node phone-link.js",
+    "test": "node --test test/",
+    "screenshots": "electron scripts/screenshots.js"
+  },
+  "dependencies": {
+    "jsqr": "^1.4.0",
+    "qrcode": "1.5.4",
+    "web-push": "^4.0.0"
+  },
+  "devDependencies": {
+    "electron": "45.6.0"
+  }
+}

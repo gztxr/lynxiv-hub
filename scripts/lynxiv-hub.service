@@ -1,0 +1,15 @@
+# Run the Lynxiv Hub server in the background for your user.
+#   cp scripts/lynxiv-hub.service ~/.config/systemd/user/
+#   (edit the path below if the repo isn't in ~/lynxiv-hub)
+#   systemctl --user enable --now lynxiv-hub
+#   loginctl enable-linger $USER   # keep it running when you're logged out
+[Unit]
+Description=Lynxiv Hub server
+After=network-online.target
+
+[Service]
+ExecStart=/usr/bin/env node %h/lynxiv-hub/server.js
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

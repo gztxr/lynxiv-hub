@@ -1,0 +1,82 @@
+name,kind,desc,pins
+DHT22 temperature and humidity sensor (AM2302),temp,"Digital temperature and humidity sensor, one data wire, 3.3-5 V. Needs a 10k pull-up on DATA (modules usually have it).",VCC;DATA;NC;GND
+DHT11 temperature and humidity sensor,temp,"Cheaper, less accurate sibling of the DHT22. One data wire.",VCC;DATA;NC;GND
+DS18B20 waterproof temperature probe,temp,"1-Wire temperature sensor in a steel probe. Needs a 4.7k pull-up on DATA.",VDD (red);GND (black);DATA (yellow)
+BME280 sensor module,temp,"Temperature, humidity and air pressure over I2C or SPI.",VIN;GND;SCL;SDA
+SHT31 sensor module,temp,"Accurate temperature and humidity over I2C.",VIN;GND;SCL;SDA
+HC-SR04 ultrasonic distance sensor,ultrasonic,"Measures 2-400 cm with sound pulses. 5 V; use a divider on ECHO for 3.3 V boards.",VCC;TRIG;ECHO;GND
+HC-SR501 PIR motion sensor,pir,"Passive infrared motion sensor with adjustable delay and sensitivity.",VCC;OUT;GND
+SG90 micro servo 9g,servo,"Small 180° hobby servo, 4.8-6 V. Wire colours: brown GND, red +5 V, orange signal.",GND (brown);+5V (red);Signal (orange)
+MG996R servo,servo,"Strong metal-gear servo for bigger loads. Needs its own 5-6 V supply.",GND (brown);+5V (red);Signal (orange)
+28BYJ-48 stepper motor with ULN2003 driver,stepper,"Cheap geared 5 V stepper with driver board.",IN1;IN2;IN3;IN4;+5V;GND
+NEMA 17 stepper motor,stepper,"Standard stepper for 3D printers and CNC. Needs a driver like A4988 or TMC2208.",
+A4988 stepper driver,motor-driver,"Stepper driver with microstepping. Set the current limit with the trimmer.",EN;MS1;MS2;MS3;RST;SLP;STEP;DIR;VMOT;GND;2B;2A;1A;1B;VDD;GND
+TMC2208 stepper driver,motor-driver,"Silent stepper driver, pin compatible with A4988.",
+L298N motor driver module,motor-driver,"Dual H-bridge for two DC motors or one stepper, up to about 2 A.",
+DRV8833 motor driver,motor-driver,"Small dual H-bridge for two DC motors, 2.7-10.8 V.",
+TB6612FNG motor driver,motor-driver,"Efficient dual DC motor driver, 1.2 A per channel.",
+5V relay module (1 channel),relay,"Relay on a board with transistor and LED. Check if it switches on HIGH or LOW.",VCC;GND;IN;COM;NO;NC
+SSD1306 0.96 inch OLED display (I2C),display,"128x64 monochrome OLED over I2C, address 0x3C.",GND;VCC;SCL;SDA
+SH1106 1.3 inch OLED display (I2C),display,"128x64 monochrome OLED, a bit larger than the SSD1306.",GND;VCC;SCL;SDA
+1602 LCD with I2C backpack,display,"16x2 character display with a PCF8574 I2C adapter.",GND;VCC;SDA;SCL
+ST7789 TFT display,display,"Small colour TFT over SPI (240x240 or 240x320).",
+ILI9341 2.8 inch TFT touch display,display,"320x240 colour TFT over SPI, often with a touch controller.",
+Waveshare e-paper display,eink,"E-ink display that keeps its picture without power. SPI.",
+MAX7219 8x8 LED matrix module,matrix,"8x8 LED matrix with driver, chainable. SPI.",VCC;GND;DIN;CS;CLK
+WS2812B LED strip,ws2812,"Addressable RGB LEDs, one data wire. 5 V, about 60 mA per LED at full white.",+5V;DIN;GND
+TP4056 USB-C Li-ion charger module,charger,"1 A single-cell lithium charger; the version with protection has six pads.",IN+;IN-;B+;B-;OUT+;OUT-
+MT3608 boost converter module,boost,"Step-up converter, 2-24 V in, adjustable up to 28 V out.",VIN+;VIN-;VOUT+;VOUT-
+LM2596 buck converter module,buck,"Step-down converter, up to 3 A, adjustable output.",IN+;IN-;OUT+;OUT-
+MP1584 mini buck converter,buck,"Tiny step-down converter, up to 3 A.",IN+;IN-;OUT+;OUT-
+18650 lithium-ion cell,li-ion,"3.7 V rechargeable cell. Use a charger with protection.",
+INA219 current sensor module,current,"Measures voltage, current and power over I2C.",VCC;GND;SCL;SDA;VIN+;VIN-
+ACS712 current sensor module,current,"Hall-effect current sensor, analog output.",VCC;OUT;GND
+MPU6050 accelerometer and gyroscope module,imu,"6-axis motion sensor over I2C (GY-521 board).",VCC;GND;SCL;SDA;XDA;XCL;AD0;INT
+DS3231 real-time clock module,rtc,"Accurate RTC with temperature compensation and a coin cell. I2C.",32K;SQW;SCL;SDA;VCC;GND
+MicroSD card module,sd,"SD card adapter for SPI, with level shifter.",GND;VCC;MISO;MOSI;SCK;CS
+NEO-6M GPS module,gps,"GPS receiver with serial output (NMEA), 9600 baud.",VCC;RX;TX;GND
+RC522 RFID reader module,rfid,"13.56 MHz RFID/NFC reader for cards and key fobs. SPI, 3.3 V only.",SDA;SCK;MOSI;MISO;IRQ;GND;RST;3.3V
+HC-05 Bluetooth module,wifi-mcu,"Classic Bluetooth serial module. 3.3 V logic on RX.",STATE;RXD;TXD;GND;VCC;EN
+SX1278 LoRa module (Ra-02),lora,"433 MHz LoRa radio, SPI, 3.3 V.",
+VS1838B IR receiver,ir,"38 kHz infrared receiver for remote controls.",OUT;GND;VCC
+KY-040 rotary encoder module,encoder,"Rotary encoder with push button.",CLK;DT;SW;+;GND
+Analog joystick module,joystick,"Two-axis joystick with push button.",GND;+5V;VRx;VRy;SW
+HX711 load cell amplifier,loadcell,"24-bit amplifier for load cells and scales.",E+;E-;A-;A+;B-;B+;GND;DT;SCK;VCC
+Load cell 5 kg,loadcell,"Strain gauge bar for kitchen scales.",Red (E+);Black (E-);White (A-);Green (A+)
+MAX6675 thermocouple module,thermocouple,"K-type thermocouple interface up to about 1000 °C. SPI.",GND;VCC;SCK;CS;SO
+Capacitive soil moisture sensor v1.2,soil,"Analog soil moisture sensor that doesn't corrode like the forked ones.",GND;VCC;AOUT
+Rain sensor module,rain,"Detects water on its tracks; digital and analog output.",VCC;GND;DO;AO
+MAX30102 pulse oximeter module,pulse,"Heart rate and blood oxygen sensor. I2C.",VIN;SDA;SCL;INT;GND
+INMP441 I2S microphone,mic,"Digital MEMS microphone with I2S output.",SCK;WS;SD;L/R;VDD;GND
+MAX9814 microphone amplifier,mic,"Microphone with automatic gain control, analog output.",GND;VDD;GAIN;OUT;AR
+MAX98357A I2S amplifier,amp,"3 W class D amplifier with I2S input.",LRC;BCLK;DIN;GAIN;SD;GND;VIN
+PAM8403 amplifier module,amp,"Stereo 3 W class D amplifier, 5 V.",
+Active buzzer module,buzzer,"Beeps by itself when powered. Polarity matters.",VCC;I/O;GND
+Passive buzzer module,buzzer,"Plays tones from a PWM signal.",VCC;I/O;GND
+TTP223 touch sensor module,touch,"Capacitive touch button, digital output.",VCC;I/O;GND
+BH1750 light sensor module,light,"Ambient light in lux over I2C.",VCC;GND;SCL;SDA;ADDR
+A3144 hall sensor,hall,"Hall-effect switch: output goes low near a magnet.",VCC;GND;OUT
+Reed switch module,reed,"Magnetic switch, closes near a magnet.",VCC;GND;DO
+MH-Z19 CO2 sensor,co2,"NDIR CO2 sensor with serial output.",
+SCD40 CO2 sensor,co2,"Small photoacoustic CO2 sensor with temperature and humidity. I2C.",VDD;GND;SCL;SDA
+MQ-2 gas sensor module,gas,"Gas and smoke sensor with heater; needs warm-up.",VCC;GND;DO;AO
+ESP32 DevKit V1 (ESP32-WROOM-32),esp32,"ESP32 board with USB, 30 or 38 pins. Wi-Fi and Bluetooth.",3V3;EN;VP (GPIO36);VN (GPIO39);GPIO34;GPIO35;GPIO32;GPIO33;GPIO25;GPIO26;GPIO27;GPIO14;GPIO12;GND;GPIO13;VIN;GPIO23;GPIO22;TX (GPIO1);RX (GPIO3);GPIO21;GPIO19;GPIO18;GPIO5;GPIO17;GPIO16;GPIO4;GPIO2;GPIO15
+ESP32-C3 SuperMini,esp32,"Tiny ESP32-C3 board with USB-C.",
+ESP32-S3 DevKitC,esp32,"ESP32-S3 board with USB, Wi-Fi and Bluetooth LE.",
+ESP32-CAM,camera,"ESP32 with an OV2640 camera and SD card slot.",
+Wemos D1 mini (ESP8266),wifi-mcu,"Small ESP8266 Wi-Fi board.",RST;A0;D0;D5;D6;D7;D8;3V3;TX;RX;D1;D2;D3;D4;GND;5V
+NodeMCU v3 (ESP8266),wifi-mcu,"ESP8266 Wi-Fi board with USB.",
+Raspberry Pi Pico,pico,"RP2040 board, dual core, 26 GPIO.",
+Raspberry Pi Pico W,pico,"RP2040 board with Wi-Fi.",
+Arduino Uno R3,arduino,"The classic ATmega328P board, 5 V.",
+Arduino Nano,arduino,"Small ATmega328P board, breadboard friendly.",
+Arduino Pro Micro,arduino,"ATmega32U4 board that can act as a USB keyboard.",
+Raspberry Pi 5,sbc,"Single-board computer with Linux.",
+Raspberry Pi Zero 2 W,sbc,"Small single-board computer with Wi-Fi.",
+USB-C breakout board,usb-c,"USB-C socket on a small board with 5 V and data pads.",VBUS;GND;D+;D-;CC1;CC2
+6x6 mm tactile push button,button,"Standard through-hole push button.",
+Slide switch SS12D00,switch,"Small on/off slide switch.",
+Coin vibration motor,vibe,"Flat 3 V vibration motor for haptic feedback.",
+5V DC fan 40 mm,fan,"Small brushless fan.",
+5V water pump (submersible),pump,"Small pump for plant watering, run it through a MOSFET.",
+10k potentiometer,pot,"Rotary knob, analog value.",
